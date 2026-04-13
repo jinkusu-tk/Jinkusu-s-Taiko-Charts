@@ -1,0 +1,9 @@
+Title:       Shiawase
+Artist(s):   Dion Timmer
+From:        Rocket League
+Charter(s):  JinkusuSPL
+Difficulty:  11*
+Genre:       ゲームミュージック (Game Music)
+BPM:         150.0
+TJADB ID:    
+Last Update: 2026-04-11
